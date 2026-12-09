@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Illusion 作品技术特色回顾：角色编辑、渲染与模组架构</title>
+<meta name="description" content="回顾 Illusion 系列 3D 游戏在角色编辑器、实时渲染与模组扩展方面的技术特点，帮助玩家理解为什么这些作品能长期保持活跃社区。">
+<link rel="canonical" href="https://wailianbot1.github.io/iuwpzpb-cn/">
+<meta property="og:title" content="Illusion 作品技术特色回顾：角色编辑、渲染与模组架构">
+<meta property="og:description" content="回顾 Illusion 系列 3D 游戏在角色编辑器、实时渲染与模组扩展方面的技术特点，帮助玩家理解为什么这些作品能长期保持活跃社区。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://wailianbot1.github.io/iuwpzpb-cn/">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Illusion 作品技术特色回顾：角色编辑、渲染与模组架构", "description": "回顾 Illusion 系列 3D 游戏在角色编辑器、实时渲染与模组扩展方面的技术特点，帮助玩家理解为什么这些作品能长期保持活跃社区。", "inLanguage": "zh-CN", "mainEntityOfPage": "https://wailianbot1.github.io/iuwpzpb-cn/", "author": {"@type": "Organization", "name": "游戏资料笔记"}, "datePublished": "2026-12-09"}</script>
+<style>
+body{margin:0;background:#f4f6f7;color:#222;font:16px/1.85 "Microsoft YaHei","Helvetica Neue",Arial,sans-serif}
+main{max-width:760px;margin:0 auto;padding:28px 20px 60px;background:#fff;min-height:100vh;box-shadow:0 0 20px rgba(0,0,0,.05)}
+h1{font-size:1.6rem;line-height:1.4;color:#37474f;margin:.4em 0 .6em}
+h2{font-size:1.2rem;border-left:4px solid #37474f;padding-left:10px;margin:1.6em 0 .6em}
+a{color:#37474f} table{border-collapse:collapse;width:100%;margin:1em 0} th,td{border:1px solid #ddd;padding:8px 10px;text-align:left} th{background:#f4f6f7}
+dt{font-weight:bold;margin-top:.8em} dd{margin:.2em 0 0 1em}
+.nav{font-size:.9rem;color:#777} footer{margin-top:2.5em;padding-top:1em;border-top:1px solid #eee;font-size:.85rem;color:#777}
+</style>
+</head>
+<body>
+<main>
+<div class="nav"><a href="https://wailianbot1.github.io/">资料笔记目录</a> › 游戏资料</div>
+<article>
+<h1>Illusion 作品技术特色回顾</h1>
+<p>Illusion 系列能在十年里持续有人玩，靠的不只是题材，更多是技术取向：开放的数据结构、可扩展的角色编辑器，以及相对宽松的插件机制。本文从技术角度做一个简短回顾。</p>
+<h2>1. 角色编辑器是核心</h2>
+<p>编辑器把身体比例、面部骨骼、发型、服装材质拆成几十个滑杆，每个参数都有独立的数值范围。玩家保存后得到的是一张带数据的图片，既可以分享，也可以被其他玩家读取、微调。这种「图片即存档」的设计，是人物卡文化的基础。</p>
+<h2>2. 渲染与光影</h2>
+<ul><li>基于 Unity 引擎，早期作品使用传统前向渲染，后期逐步引入更丰富的后处理。</li><li>玩家社区开发了多种光照与景深插件，可以把游戏变成接近摄影棚的效果。</li><li>代价是显存占用上升，所以画面插件要按显卡能力取舍。</li></ul>
+<h2>3. 插件与模组架构</h2>
+<p>社区普遍使用 BepInEx 作为插件加载框架，在此之上有翻译、界面增强、工作室扩展等大量插件。理解这一层之后，排查报错就有了方向：先看 BepInEx 日志，再定位到具体插件。</p>
+<h2>4. 各代作品的取舍</h2>
+<table><thead><tr><th>作品</th><th>侧重点</th></tr></thead><tbody><tr><td>Honey Select</td><td>编辑与摄影</td></tr><tr><td>Koikatsu</td><td>日常模拟</td></tr><tr><td>AI-Shoujo</td><td>开放探索</td></tr><tr><td>HoneyCome</td><td>剧情体验</td></tr></tbody></table>
+<p>想按作品查看更详细的介绍，可以打开 <a href="https://iuwpzpb.cn/">Illusion 作品回顾馆</a>；关于中文资料的集合，参见 <a href="https://illusiong.com/">illusiong.com</a>。</p>
+<h2>小结</h2>
+<p>了解技术脉络之后，再看某个报错或某个画面效果就不再是黑盒。建议遇到问题时，把版本号、插件列表和日志一起整理，求助效率会高很多。</p>
+<h2>补充：延伸阅读</h2>
+<p>如果你对某个具体作品的细节感兴趣，可以回到 <a href="https://iuwpzpb.cn/">作品回顾馆首页</a> 继续翻阅。每一篇介绍都会尽量写明版本与适用环境，读的时候留意这两项，就不容易把不同时期的资料混在一起。</p>
+</article>
+<footer>本页为玩家整理的游戏资料笔记，内容仅供参考，更新于 2026-12-09。 <a href="https://wailianbot1.github.io/">返回目录</a></footer>
+</main>
+</body>
+</html>
